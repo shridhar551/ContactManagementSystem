@@ -1,0 +1,1 @@
+public class Contact{String name,phone,email;Contact(String n,String p,String e){name=n;phone=p;email=e;}public String toString(){return name+" | "+phone+" | "+email;}}
